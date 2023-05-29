@@ -8,6 +8,7 @@
 ## [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/description/)
 ## [109. Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) ⭐ ❓ 
 ## [449. Serialize and Deserialize BST](https://leetcode.com/problems/serialize-and-deserialize-bst/)
+## [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
 
 
 
