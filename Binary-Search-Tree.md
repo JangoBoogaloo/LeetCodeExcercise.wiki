@@ -20,6 +20,7 @@
 ## [669. Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/description/)
 ## [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/description/) ⭐ 
 ## [501. Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree/)
+## [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/description/)
 
 # Unique Binary Search Tree
 ## [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/description/) 👎 
