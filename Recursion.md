@@ -5,4 +5,4 @@
 ## [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/description/)
 ## [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/description/)
 ## [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/description/)
-## [394. Decode String](https://leetcode.com/problems/decode-string/description/)
+## [394. Decode String](https://leetcode.com/problems/decode-string/description/) ⭐ 
