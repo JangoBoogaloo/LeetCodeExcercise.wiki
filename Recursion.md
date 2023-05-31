@@ -6,3 +6,4 @@
 ## [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/description/)
 ## [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/description/)
 ## [394. Decode String](https://leetcode.com/problems/decode-string/description/) ⭐ 
+## [50. Pow(x, n)](https://leetcode.com/problems/powx-n/description/) ⭐ 
