@@ -7,3 +7,4 @@
 ## [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/description/)
 ## [394. Decode String](https://leetcode.com/problems/decode-string/description/) ⭐ 
 ## [50. Pow(x, n)](https://leetcode.com/problems/powx-n/description/) ⭐ 
+## [231. Power of Two](https://leetcode.com/problems/power-of-two/description/) ⭐ 
