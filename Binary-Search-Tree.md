@@ -23,6 +23,9 @@
 ## [173. Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/description/)
 ## [285. Inorder Successor in BST](https://leetcode.com/problems/inorder-successor-in-bst/) ⭐
 
+# Day 4
+## [958. Check Completeness of a Binary Tree](https://leetcode.com/problems/check-completeness-of-a-binary-tree/description/) ⭐ 
+
 # Unique Binary Search Tree
 ## [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/description/) 👎 
 ## [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/description/)
