@@ -33,7 +33,8 @@
 ## [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)
 ## [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
 ## [1110. Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest/)
-## [863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) ⭐ ❓ 
+## [863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/) ⭐ 
+## [2445. Number of Nodes With Value One](https://leetcode.com/problems/number-of-nodes-with-value-one/) ⭐ 
 
 # Unique Binary Search Tree
 ## [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/description/) 👎 
