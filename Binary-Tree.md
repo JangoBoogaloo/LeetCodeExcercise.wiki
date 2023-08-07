@@ -2,15 +2,11 @@
 ## [938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/)
 Given the root node of a binary search tree and two integers low and high, return the sum of values of all nodes with a value in the inclusive range [low, high].
 
+## [897. Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/)
 <details>
-
 <summary>Hint</summary>
 
-asdlfkasjf
 </details>
-
-## [897. Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/)
-
 ## [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/description/)
 
 ## [108. Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/)
