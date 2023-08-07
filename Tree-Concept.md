@@ -1,6 +1,11 @@
-## Predecessor
+## Predecessor & Successor
+the previous/after node visited in certain order
 
-## Successor
+### Inorder predecessor
+previous node in the inorder traversal of it
+
+### Inorder Successor
+after node in the inorder traversal of it
 
 ## Traversal
 
