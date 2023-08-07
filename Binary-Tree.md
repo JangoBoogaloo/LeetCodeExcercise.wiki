@@ -37,6 +37,9 @@
 ## [2445. Number of Nodes With Value One](https://leetcode.com/problems/number-of-nodes-with-value-one/) ⭐ 
 ## [652. Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees/) ⭐ 
 
+# Day 6
+## [776. Split BST](https://leetcode.com/problems/split-bst/) ⭐ 
+
 # Unique Binary Search Tree
 ## [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/description/) 👎 
 ## [95. Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/description/)
