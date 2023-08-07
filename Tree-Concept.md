@@ -4,7 +4,7 @@
 
 ## Traversal
 
-### [Inorder Traversal]()
+### Inorder
 
 ### Preorder
 
