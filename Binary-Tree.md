@@ -1,7 +1,7 @@
 # Day 1
 ## [938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/)
 <details>
-<summary>Solution<summary>
+<summary>Solution</summary>
 
 asdfasdfasdfasdfasdf
 </details>
