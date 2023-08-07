@@ -3,6 +3,7 @@
 Given the root node of a binary search tree and two integers low and high, return the sum of values of all nodes with a value in the inclusive range [low, high].
 
 ## [897. Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/)
+Given the root of a binary search tree, rearrange the tree in in-order so that the leftmost node in the tree is now the root of the tree, and every node has no left child and only one right child.
 <details>
 <summary>Hint</summary>
 
