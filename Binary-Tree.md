@@ -1,7 +1,7 @@
 # Day 1
 ## [938. Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/)
 <details>
-asdfasdfasdfasdfsdafasdfasd
+### Solution
 </details>
 
 ## [897. Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/)
