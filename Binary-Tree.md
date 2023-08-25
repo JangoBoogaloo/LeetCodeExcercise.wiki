@@ -55,6 +55,7 @@ height-balanced
 # Day 6
 ## [776. Split BST](https://leetcode.com/problems/split-bst/) ⭐ 
 ## [654. Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree/)
+## [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
 
 # Unique Binary Search Tree
 ## [96. Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/description/) 👎 
