@@ -1,2 +1,2 @@
 ## Exact Count/Sum X problem
-`less than X` - `less than X - 1`
+`at most X` - `at most X - 1` = `exact X`
