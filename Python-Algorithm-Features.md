@@ -2,5 +2,5 @@
 
 Instead of manually write binary search. Use `bisect_left` or `bisect_right`
 
-## Accumulate
+## [accumulate](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
 
