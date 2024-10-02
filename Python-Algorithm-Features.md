@@ -9,7 +9,7 @@ Instead of manually write binary search. Use `bisect_left` or `bisect_right`
     1, 2, 3, 4, 5
 ```
 
-## [cache](https://docs.python.org/3/library/functools.html)
+## [cache](https://docs.python.org/3/library/functools.html) (Nice trick for DP)
 ```Python
 @cache
 def factorial(n):
