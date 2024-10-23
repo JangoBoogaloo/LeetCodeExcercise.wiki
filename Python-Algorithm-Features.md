@@ -23,3 +23,19 @@ def factorial(n):
 479001600
 ```
 ⚠️ Manually DP caching might still be faster than decorator
+
+## [combination](https://docs.python.org/3/library/itertools.html#itertools.combinations)
+```Python
+a = ["a", "b", "c"]
+print(list(combinations(a, 2)))
+
+[('a', 'b'), ('a', 'c'), ('b', 'c')]
+```
+
+## [permutation](https://docs.python.org/3/library/itertools.html#itertools.combinations)
+```Python
+a = ["a", "b", "c"]
+print(list(permutations(a, 2)))
+
+[('a', 'b'), ('a', 'c'), ('b', 'a'), ('b', 'c'), ('c', 'a'), ('c', 'b')]
+```
