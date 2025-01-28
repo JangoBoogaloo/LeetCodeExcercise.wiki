@@ -39,3 +39,6 @@ print(list(permutations(a, 2)))
 
 [('a', 'b'), ('a', 'c'), ('b', 'a'), ('b', 'c'), ('c', 'a'), ('c', 'b')]
 ```
+
+## [heapq](https://docs.python.org/3/library/heapq.html)
+By default it is min heap
