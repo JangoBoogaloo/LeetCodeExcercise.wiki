@@ -1,6 +1,7 @@
 ## [bisect](https://docs.python.org/3/library/bisect.html)
 
-Instead of manually write binary search. Use `bisect_left` or `bisect_right`
+Instead of manually write binary search. Use [`bisect_left` or `bisect_right`](https://github.com/JangoBoogaloo/LeetCodeExcercise/commit/b2b5abb7b2bd7528e8faf2514eadd650cd483c5b)
+
 
 ## [accumulate](https://docs.python.org/3/library/itertools.html#itertools.accumulate) (Prefix Ops: +, *, max ....)
 ```Python
