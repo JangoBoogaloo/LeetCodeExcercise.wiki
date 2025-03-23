@@ -1,6 +1,6 @@
 ## [bisect](https://docs.python.org/3/library/bisect.html)
 
-Instead of manually write binary search. Use [`bisect_left` or `bisect_right`](https://github.com/JangoBoogaloo/LeetCodeExcercise/commit/b2b5abb7b2bd7528e8faf2514eadd650cd483c5b)
+Instead of manually write binary search. Use [`bisect_left` or `bisect_right`](https://github.com/JangoBoogaloo/LeetCodeExcercise/blob/main/leetcodePython/BinarySearch/bisect_cheat.py)
 ```Python
 from bisect import bisect_left, bisect_right
 
