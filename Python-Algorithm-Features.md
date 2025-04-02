@@ -57,3 +57,26 @@ print(list(permutations(a, 2)))
 
 ## [heapq](https://docs.python.org/3/library/heapq.html)
 By default it is min heap
+
+
+## Custom Compare
+
+### Sort
+```Python
+    data = [(1, 1), (2, 3), (3, 1)]
+    data.sort(key=lambda x: x[0] + x[1])
+    print(data) 
+    # [(1, 1), (3, 1), (2, 3)]
+```
+
+### Data Structure: [`__lt__`](https://www.pynerds.com/python-classes-lt-method/)
+
+```Python
+class Word:
+    def __init__(self, word: str, freq: int):
+        self.word = word
+        self.freq = freq
+
+    def __lt__(self, other):
+        return self.freq < other.freq or (self.freq == other.freq and self.word > other.word)
+```
